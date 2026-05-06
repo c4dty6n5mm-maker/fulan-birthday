@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>扶蓝的夏日生日派对 · 6.27 — 6.28</title>
+<meta name="description" content="扶蓝的夏日生日派对邀请函 · 来一起过一个清甜明亮的周末吧！" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Long+Cang&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --pink: #FF6FB5;
+    --pink-soft: #FFB7D6;
+    --coral: #FF8A65;
+    --yellow: #FFE15D;
+    --mint: #5FE3C9;
+    --blue: #6DC8F3;
+    --lilac: #C3A6F5;
+    --cream: #FFF7EC;
+    --ink: #3A2E5C;
+    --ink-soft: #6B5E8C;
+    --shadow: 0 10px 30px rgba(58, 46, 92, 0.12);
+    --shadow-hard: 6px 6px 0 var(--ink);
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Fredoka', 'ZCOOL KuaiLe', 'PingFang SC', 'Hiragino Sans GB', -apple-system, system-ui, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 800px at 10% -10%, #FFD9EC 0%, transparent 55%),
+      radial-gradient(1000px 700px at 110% 10%, #CFF3FF 0%, transparent 50%),
+      radial-gradient(900px 700px at 50% 110%, #FFF3B8 0%, transparent 55%),
+      linear-gradient(180deg, #FFF7EC 0%, #FFE9F3 60%, #E6FAFF 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* 漂浮装饰 */
+  .floaties { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+  .floaties span {
+    position: absolute;
+    font-size: 42px;
+    opacity: 0.75;
+    animation: float 9s ease-in-out infinite;
+    filter: drop-shadow(2px 3px 0 rgba(0,0,0,0.06));
+  }
+  .floaties span:nth-child(1) { top: 8%;  left: 6%;  animation-delay: 0s;   font-size: 48px; }
+  .floaties span:nth-child(2) { top: 18%; right: 8%; animation-delay: 1.1s; font-size: 52px; }
+  .floaties span:nth-child(3) { top: 48%; left: 3%;  animation-delay: 2.3s; }
+  .floaties span:nth-child(4) { top: 62%; right: 5%; animation-delay: 0.8s; font-size: 50px; }
+  .floaties span:nth-child(5) { top: 80%; left: 10%; animation-delay: 1.7s; }
+  .floaties span:nth-child(6) { top: 32%; left: 48%; animation-delay: 2.8s; font-size: 36px; }
+  .floaties span:nth-child(7) { top: 88%; right: 14%; animation-delay: 0.4s; font-size: 44px; }
+  @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(-4deg); }
+    50%      { transform: translateY(-22px) rotate(6deg); }
+  }
+
+  .wrap {
+    position: relative; z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 36px 20px 80px;
+  }
+
+  /* ============ Hero ============ */
+  .hero {
+    position: relative;
+    background: #fff;
+    border: 3px solid var(--ink);
+    border-radius: 36px;
+    padding: 40px 28px 36px;
+    box-shadow: var(--shadow-hard);
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(180px 120px at 15% 20%, rgba(255, 111, 181, 0.25) 0, transparent 70%),
+      radial-gradient(160px 120px at 85% 25%, rgba(109, 200, 243, 0.25) 0, transparent 70%),
+      radial-gradient(180px 140px at 50% 105%, rgba(255, 225, 93, 0.35) 0, transparent 70%);
+    pointer-events: none;
+  }
+
+  .ribbon {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--ink);
+    border: 2.5px solid var(--ink);
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 2px;
+    box-shadow: 3px 3px 0 var(--ink);
+    transform: rotate(-3deg);
+    margin-bottom: 18px;
+  }
+
+  .subtitle {
+    font-family: 'Long Cang', 'ZCOOL KuaiLe', cursive;
+    font-size: 24px;
+    color: var(--ink-soft);
+    margin: 4px 0 10px;
+  }
+
+  .name {
+    font-family: 'ZCOOL KuaiLe', 'Fredoka', cursive;
+    font-size: clamp(64px, 14vw, 118px);
+    font-weight: 700;
+    line-height: 1;
+    margin: 10px 0 18px;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--coral) 45%, var(--yellow) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 6px;
+    filter: drop-shadow(3px 3px 0 rgba(58,46,92,0.15));
+  }
+
+  .name-tail {
+    font-family: 'ZCOOL KuaiLe', cursive;
+    font-size: 22px;
+    color: var(--ink);
+    letter-spacing: 4px;
+    margin-top: -4px;
+    margin-bottom: 22px;
+  }
+
+  .date-card {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 22px;
+    background: var(--mint);
+    color: var(--ink);
+    border: 2.5px solid var(--ink);
+    border-radius: 22px;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: 2px;
+    box-shadow: 4px 4px 0 var(--ink);
+    transform: rotate(1.5deg);
+  }
+  .date-card .dot { width: 10px; height: 10px; background: var(--pink); border: 2px solid var(--ink); border-radius: 50%; }
+
+  .tagline {
+    margin-top: 22px;
+    font-size: 17px;
+    color: var(--ink);
+    font-family: 'ZCOOL KuaiLe', 'Fredoka', sans-serif;
+    letter-spacing: 1px;
+  }
+  .tagline em {
+    font-style: normal;
+    background: linear-gradient(transparent 60%, var(--pink-soft) 60%);
+    padding: 0 2px;
+  }
+
+  /* ============ Info Pills ============ */
+  .info-grid {
+    margin-top: 22px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .pill {
+    background: #fff;
+    border: 2.5px solid var(--ink);
+    border-radius: 18px;
+    padding: 12px 8px;
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  .pill .ico { font-size: 24px; display: block; margin-bottom: 2px; }
+  .pill .k { font-size: 11px; color: var(--ink-soft); letter-spacing: 1px; }
+  .pill .v { font-size: 14px; font-weight: 700; color: var(--ink); margin-top: 2px; letter-spacing: 1px; }
+  .pill:nth-child(1) { background: #FFE7F1; }
+  .pill:nth-child(2) { background: #E1F7FF; }
+  .pill:nth-child(3) { background: #FFF3C4; }
+
+  /* ============ Section ============ */
+  .section {
+    margin-top: 28px;
+    background: #fff;
+    border: 3px solid var(--ink);
+    border-radius: 30px;
+    padding: 28px 22px;
+    box-shadow: var(--shadow-hard);
+    position: relative;
+  }
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .section-head .emoji {
+    font-size: 30px;
+    background: var(--yellow);
+    border: 2.5px solid var(--ink);
+    border-radius: 16px;
+    width: 50px; height: 50px;
+    display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 3px 3px 0 var(--ink);
+    transform: rotate(-6deg);
+  }
+  .section-title {
+    font-family: 'ZCOOL KuaiLe', cursive;
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin: 0;
+  }
+  .section p { margin: 8px 0; font-size: 15.5px; }
+  .section .muted { color: var(--ink-soft); font-size: 14px; }
+
+  .countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 18px 0 6px;
+    flex-wrap: wrap;
+  }
+  .cd-item {
+    min-width: 72px;
+    padding: 10px 8px;
+    background: var(--blue);
+    color: #fff;
+    border: 2.5px solid var(--ink);
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 3px 3px 0 var(--ink);
+    font-family: 'Fredoka', sans-serif;
+  }
+  .cd-item:nth-child(2) { background: var(--pink); }
+  .cd-item:nth-child(3) { background: var(--coral); }
+  .cd-item:nth-child(4) { background: var(--lilac); }
+  .cd-num { font-size: 34px; font-weight: 700; line-height: 1; }
+  .cd-lbl { font-size: 12px; letter-spacing: 2px; margin-top: 4px; }
+
+  /* ============ Form CTA ============ */
+  .form-cta {
+    background: linear-gradient(135deg, #FFDDED 0%, #FFF1C4 55%, #CFF3FF 100%);
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 16px 30px;
+    background: var(--pink);
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 3px solid var(--ink);
+    border-radius: 999px;
+    box-shadow: 5px 5px 0 var(--ink);
+    transition: transform .15s ease, box-shadow .15s ease;
+    font-family: 'ZCOOL KuaiLe', sans-serif;
+  }
+  .cta-btn:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--ink); }
+  .cta-btn:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--ink); }
+
+  .qr-hint {
+    margin-top: 14px;
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  .form-frame-wrap {
+    margin-top: 18px;
+    border: 3px solid var(--ink);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0 var(--ink);
+    background: #fff;
+  }
+  .form-frame-wrap iframe {
+    display: block;
+    width: 100%;
+    height: 820px;
+    border: 0;
+  }
+
+  .notice {
+    margin-top: 16px;
+    padding: 14px 16px;
+    background: #FFF3C4;
+    border: 2.5px dashed var(--ink);
+    border-radius: 18px;
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  .checklist {
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .checklist li {
+    padding: 8px 12px;
+    background: #fff;
+    border: 2px solid var(--ink);
+    border-radius: 14px;
+    margin-bottom: 8px;
+    font-size: 14.5px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .checklist li::before {
+    content: "🌈";
+    font-size: 18px;
+  }
+  .checklist li:nth-child(2)::before { content: "🍉"; }
+  .checklist li:nth-child(3)::before { content: "🍦"; }
+  .checklist li:nth-child(4)::before { content: "🎀"; }
+
+  .footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--ink-soft);
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+  .footer .heart { color: var(--pink); }
+
+  @media (max-width: 480px) {
+    .wrap { padding: 20px 14px 60px; }
+    .hero { padding: 32px 20px 28px; border-radius: 28px; }
+    .section { padding: 22px 16px; border-radius: 24px; }
+    .info-grid { grid-template-columns: 1fr 1fr; }
+    .info-grid .pill:nth-child(3) { grid-column: span 2; }
+    .form-frame-wrap iframe { height: 780px; }
+    .cd-item { min-width: 64px; }
+    .cd-num { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="floaties" aria-hidden="true">
+  <span>🍉</span>
+  <span>🍦</span>
+  <span>🌻</span>
+  <span>🛟</span>
+  <span>🌈</span>
+  <span>🌊</span>
+  <span>🍋</span>
+</div>
+
+<div class="wrap">
+
+  <!-- ========== Hero ========== -->
+  <header class="hero">
+    <div class="ribbon">SUMMER · BIRTHDAY · PARTY</div>
+    <div class="subtitle">你是盛夏里最甜的那口冰</div>
+    <h1 class="name">扶&nbsp;蓝</h1>
+    <div class="name-tail">的 生 日 派 对</div>
+
+    <div class="date-card">
+      <span class="dot"></span>
+      <span>06.27 · Sat</span>
+      <span style="opacity:.4">—</span>
+      <span>06.28 · Sun</span>
+    </div>
+
+    <p class="tagline">
+      两天一夜，<em>吃喝玩闹</em> 全凭你点单 ✿<br/>
+      带上好心情就行，其他交给扶蓝 🌸
+    </p>
+
+    <div class="info-grid">
+      <div class="pill">
+        <span class="ico">📍</span>
+        <div class="k">LOCATION</div>
+        <div class="v">待定 · TBD</div>
+      </div>
+      <div class="pill">
+        <span class="ico">🎪</span>
+        <div class="k">PROGRAM</div>
+        <div class="v">待定 · TBD</div>
+      </div>
+      <div class="pill">
+        <span class="ico">🎈</span>
+        <div class="k">DRESS CODE</div>
+        <div class="v">多巴胺配色</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== Countdown ========== -->
+  <section class="section">
+    <div class="section-head">
+      <span class="emoji">⏳</span>
+      <h2 class="section-title">距离 开 party 还有</h2>
+    </div>
+    <div class="countdown" id="countdown">
+      <div class="cd-item"><div class="cd-num" id="cd-d">--</div><div class="cd-lbl">DAYS</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-h">--</div><div class="cd-lbl">HOURS</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-m">--</div><div class="cd-lbl">MINS</div></div>
+      <div class="cd-item"><div class="cd-num" id="cd-s">--</div><div class="cd-lbl">SECS</div></div>
+    </div>
+    <p class="muted" style="text-align:center; margin-top:10px;">（以 6月27日 00:00 为准 · 准时开香槟 🥂）</p>
+  </section>
+
+  <!-- ========== About ========== -->
+  <section class="section">
+    <div class="section-head">
+      <span class="emoji" style="background: var(--mint);">🌞</span>
+      <h2 class="section-title">这次 party 长这样</h2>
+    </div>
+    <ul class="checklist">
+      <li>两天一夜的夏日限定小聚，松弛感拉满</li>
+      <li>吃吃喝喝 —— 你爱吃什么我们一起安排</li>
+      <li>冰凉治愈系 —— 冰淇淋 / 冰沙 / 西瓜不限量</li>
+      <li>玩什么？看大家投票，越多巴胺越好</li>
+    </ul>
+    <div class="notice">
+      📌 <strong>地点和娱乐项目还在敲定中</strong>，先把你的偏好告诉我，
+      我会根据大家的投票结果来敲场地和节目单～
+    </div>
+  </section>
+
+  <!-- ========== Form CTA ========== -->
+  <section class="section form-cta" id="rsvp">
+    <div class="section-head">
+      <span class="emoji" style="background: var(--pink);">✍️</span>
+      <h2 class="section-title">来，填一下小问卷</h2>
+    </div>
+    <p>想了解一下大家这两天哪个时段最合适、喜欢吃什么、想玩什么。<br/>
+       花你 <strong>1 分钟</strong>，让这个周末更对味 🍧</p>
+
+    <!--
+      ============================================================
+      【重要】部署前需要替换下面的问卷链接：
+      1. 去 wj.qq.com（腾讯问卷）或 wenjuan.com（问卷星）按 README
+         创建好问卷，复制问卷链接和"嵌入代码/iframe 地址"
+      2. 把 FORM_LINK 换成问卷分享链接（用于按钮跳转/二维码）
+      3. 把 FORM_EMBED_URL 换成问卷的 iframe 嵌入地址
+         （如果问卷平台不支持 iframe 嵌入，可以把下面 <div class="form-frame-wrap"> 整块删除，只保留按钮）
+      ============================================================
+    -->
+    <a class="cta-btn" href="FORM_LINK" target="_blank" rel="noopener">
+      去填问卷 →
+    </a>
+    <div class="qr-hint">手机扫问卷链接二维码也可以，收集结果仅扶蓝可见 🤫</div>
+
+    <div class="form-frame-wrap">
+      <iframe
+        src="FORM_EMBED_URL"
+        title="扶蓝生日派对问卷"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allow="clipboard-write"
+      ></iframe>
+    </div>
+  </section>
+
+  <div class="footer">
+    MADE WITH <span class="heart">♥</span> FOR 扶蓝 · SUMMER 2026
+  </div>
+</div>
+
+<script>
+  // Countdown to 2026-06-27 00:00 local time
+  (function () {
+    const target = new Date(2026, 5, 27, 0, 0, 0).getTime(); // month is 0-indexed: 5 = June
+    const $d = document.getElementById('cd-d');
+    const $h = document.getElementById('cd-h');
+    const $m = document.getElementById('cd-m');
+    const $s = document.getElementById('cd-s');
+
+    function pad(n) { return String(n).padStart(2, '0'); }
+
+    function tick() {
+      const diff = target - Date.now();
+      if (diff <= 0) {
+        $d.textContent = '00'; $h.textContent = '00'; $m.textContent = '00'; $s.textContent = '00';
+        document.querySelector('.section-title').textContent = 'Party is ON! 🎉';
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      $d.textContent = pad(d);
+      $h.textContent = pad(h);
+      $m.textContent = pad(m);
+      $s.textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+</script>
+</body>
+</html>
